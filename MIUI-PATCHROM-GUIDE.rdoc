@@ -6,7 +6,8 @@ Libs: instale antes do repo
 
 IMPORTANT PACKAGES:
 
-sudo apt-get update && sudo apt-get install apktool vim android-tools curl repo
+$ sudo apt-get update && sudo apt-get install apktool vim android-tools curl repo
+
 Depending of LINUX distro will need to install apktool manually ( use the package auto installer bash /script.sh) CAN BE FOUND ON XDA-DEVELOPERS
 
 ALL LIBS:
