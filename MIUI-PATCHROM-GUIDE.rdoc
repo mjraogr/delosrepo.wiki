@@ -70,7 +70,8 @@ link Marshmallow or KK branch
   repo init -u git://github.com/MiCode/patchrom.git -b miui-7 -m android-4.4.4.xml
  
 6-Download Scripts zip and extract all scripts into device folder 
-https://drive.google.com/file/d/0B729EZZez1pNdFV6WUFibmJhY3M/view
+https://drive.google.com/open?id=0B729EZZez1pNdFV6WUFibmJhY3M
+
   "make sure to edit makefile and releasetool.py script as per your device(name and dpi etc)"
 
 Go back to /home/bin to continue (volte pra o diretorio "/bin" e crie o "/patchrom" folder)
