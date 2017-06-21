@@ -138,9 +138,9 @@ USUÁRIO TTY DE LOGIN@   IDLE   JCPU   PCPU WHAT mjr  tty8  :0               19:
 
 RESTART PROCESS BY PATCHROM FOLDER (caso decompile o framework comece daqui o repo senao use somente cd patchrom)
 
-$    . build/envsetup.sh  "or" source build/envsetup.sh
-$   cd devicename
-$   make firstpatch
+* $   . build/envsetup.sh  "or" source build/envsetup.sh
+* $   cd devicename
+* $   make firstpatch
 
 Now go ahead fix all path rejections indicates on temp folder 
 
