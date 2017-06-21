@@ -76,10 +76,10 @@ https://drive.google.com/open?id=0B729EZZez1pNdFV6WUFibmJhY3M
 
 Go back to /home/bin to continue (volte pra o diretorio "/bin" e crie o "/patchrom" folder)
 
-$    mkdir patchrom
-$    cd patchrom
-$    repo init -u git://github.com/MiCode/patchrom.git -b miui-7 -m android-4.4.4.xml
-$    repo init -u git://github.com/MiCode/patchrom.git -b miui-7 -m android-4.4.4.xml
+* $    mkdir patchrom
+* $    cd patchrom
+* $    repo init -u git://github.com/MiCode/patchrom.git -b miui-7 -m android-4.4.4.xml
+* $    repo init -u git://github.com/MiCode/patchrom.git -b miui-7 -m android-4.4.4.xml
 
 7 -SYNCING MI CODE (agora vamos sincronizar)
 
