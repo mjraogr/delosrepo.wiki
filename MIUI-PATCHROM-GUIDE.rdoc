@@ -37,13 +37,14 @@ create a folder name on /home directory  "android-sdk-linux" and extract zip ins
 Best option : Use Android Studio package (is better) install and configure custom mode to set android-sdk patches
 
 EDITORS 
-gedit ~/.bashrc
-vim ~/.bashrc
-xed ~/.bashrc
+$ gedit ~/.bashrc
+$ vim ~/.bashrc
+$ xed ~/.bashrc
 
 A-Put This Two Lines On top Of .bashrc and save file
  
 export PATH=${PATH}:~/android-sdk-linux/tools
+
 export PATH=${PATH}:~/android-sdk-linux/platform-tools
 
 run the bashrc to fix
