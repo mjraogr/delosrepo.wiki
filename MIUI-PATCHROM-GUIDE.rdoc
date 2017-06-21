@@ -18,10 +18,10 @@ Patchrom Libs that works (que funcionam) at linux Ubuntu 16.04,17 and Mint, Fedo
 sudo apt-get install bison build-essential curl flex git git-core gnupg gperf libesd0-dev liblz4-tool libncurses5-dev libsdl1.2-dev libxml2 libxml2-utils lzop pngcrush schedtool squashfs-tools xsltproc zip zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev ccache libgl1-mesa-dev unzip lib32z1-dev make python-networkx zlib1g-dev:i386 phablet-tools
 
 2 - INSTALLING JDK JAVA 
-(1) $ sudo add-apt-repository ppa:webupd8team/java
-(2) $ sudo apt-get update
-(3) $ sudo apt-get install oracle-java7-installer  or sudo apt-get install oracle-java8-installer or sudo apt-get install oracle-java9-installer 
-(4) $ java -version 
+* $ sudo add-apt-repository ppa:webupd8team/java
+* $ sudo apt-get update
+* $ sudo apt-get install oracle-java7-installer  or if sudo apt-get install oracle-java8-installer or if sudo apt-get install oracle-java9-installer 
+* $ java -version 
 
 mv java-version_folder /usr/lib/jvm if you flash tar.gz
 
@@ -123,17 +123,17 @@ HOW TO DECOMPILE FILES??
 2)Put framework apk of your stock rom on device folder and start terminal 
 3)$ apktool if framework-res.apk  ( you can check framework installed correctly in your /home/username/apktool/1-framework
 
-Illustration example decompiling service.jar file
+((*Illustration example decompiling service.jar file*))
+
 $ apktool d services.jar
 
  02:25:47 up  7:00,  1 user,  load average: 1,12, 0,93, 0,93
-USUÁRIO TTY      DE               LOGIN@   IDLE   JCPU   PCPU WHAT
-mjr      tty8     :0               19:29    7:00m 15:06   0.64s mate-session
-I: Using Apktool 2.0.2-dirty on services.jar
-I: Baksmaling classes.dex...
-I: Copying assets and libs...
-I: Copying unknown files...
-I: Copying original files...
+USUÁRIO TTY DE LOGIN@   IDLE   JCPU   PCPU WHAT mjr  tty8  :0               19:29    7:00m 15:06   0.64s mate-session
+=== I: Using Apktool 2.0.2-dirty on services.jar
+=== I: Baksmaling classes.dex...
+=== I: Copying assets and libs...
+=== I: Copying unknown files...
+=== I: Copying original files...
 
 
 RESTART PROCESS BY PATCHROM FOLDER (caso decompile o framework comece daqui o repo senao use somente cd patchrom)
