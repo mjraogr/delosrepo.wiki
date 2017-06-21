@@ -4,7 +4,8 @@ Libs: instale antes do repo
 
 1 - INSTALLING LIBS
 
-IMPORTANT PACKAGES
+IMPORTANT PACKAGES:
+
 sudo apt-get update && sudo apt-get install apktool vim android-tools curl repo
 Depending of LINUX distro will need to install apktool manually ( use the package auto installer bash /script.sh) CAN BE FOUND ON XDA-DEVELOPERS
 
@@ -16,11 +17,10 @@ Patchrom Libs that works (que funcionam) at linux Ubuntu 16.04,17 and Mint, Fedo
 sudo apt-get install bison build-essential curl flex git git-core gnupg gperf libesd0-dev liblz4-tool libncurses5-dev libsdl1.2-dev libxml2 libxml2-utils lzop pngcrush schedtool squashfs-tools xsltproc zip zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev ccache libgl1-mesa-dev unzip lib32z1-dev make python-networkx zlib1g-dev:i386 phablet-tools
 
 2 - INSTALLING JDK JAVA 
-
-$ sudo add-apt-repository ppa:webupd8team/java
-$ sudo apt-get update
-$ sudo apt-get install oracle-java7-installer  or sudo apt-get install oracle-java8-installer or sudo apt-get install oracle-java9-installer 
-$ java -version 
+(1) $ sudo add-apt-repository ppa:webupd8team/java
+(2) $ sudo apt-get update
+(3) $ sudo apt-get install oracle-java7-installer  or sudo apt-get install oracle-java8-installer or sudo apt-get install oracle-java9-installer 
+(4) $ java -version 
 
 mv java-version_folder /usr/lib/jvm if you flash tar.gz
 
@@ -94,6 +94,7 @@ ADB CONNECTING make sure that the android-tools are present ( libs step)
 check developer options and set adb debuging
 
 $    adb device
+
 $    adb reboot recovery ( caso queira conecte o aparelho ja no modo recovery)
  
 $  ../tools/releasetools/ota_target_from_phone -r
@@ -105,12 +106,13 @@ $   gedit makefile  (USE THE FILES INDICATE ON THE 6 STEP)
 $   make workspace
 
 IF WILL USE DECOMPILE FRAMEWORK MODES DONT TYPE "MAKE WORKSPACE" AND PUT FOLDERS BELOW ON DEVICE FOLDER
-framework-res
-framework.jar.out
-framework2.jar.out
-services.jar.out
-android.policy.jar.out 
-telephony-common.jar.out  
+
+*  android.policy.jar.out 
+*  framework-res
+*  framework.jar.out
+*  framework2.jar.out
+*  services.jar.out
+*  telephony-common.jar.out  
 
 HOW TO DECOMPILE FILES??
 
@@ -120,6 +122,7 @@ HOW TO DECOMPILE FILES??
 
 Illustration example decompiling service.jar file
 $ apktool d services.jar
+
  02:25:47 up  7:00,  1 user,  load average: 1,12, 0,93, 0,93
 USUÁRIO TTY      DE               LOGIN@   IDLE   JCPU   PCPU WHAT
 mjr      tty8     :0               19:29    7:00m 15:06   0.64s mate-session
