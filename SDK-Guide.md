@@ -1,5 +1,7 @@
-open terminal and typy sequency below
-Java OpenJDK 7 or upper is needed
+* Java OpenJDK 7 or more recent version installed is necessary to run sdk
+
+open terminal and type the commands below
+
 
 $ wget http://dl.google.com/android/android-sdk_r20-linux.tgz
 $ tar -xvzf android-sdk_r20-linux.tgz
